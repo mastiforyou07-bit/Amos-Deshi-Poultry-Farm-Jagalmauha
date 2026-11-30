@@ -1,0 +1,6 @@
+{
+  "name": "Amos Deshi Poultry Farms",
+  "description": "देसी मुर्गी पालन व्यवसाय प्रबंधन ऐप - चूजा खरीद, दाना खर्च, मुर्गा बिक्री, स्टॉक और मुनाफा-नुकसान का पूरा हिसाब।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
